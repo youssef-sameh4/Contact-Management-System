@@ -1,0 +1,154 @@
+﻿  Contact_Management_System.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Contact_Management_System.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Contact_Management_System.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Contact_Management_System.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Contact_Management_System.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Contact_Management_System.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Contact_Management_System.cpp')
+  
+  clsAddedContact.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsAddedContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsAddedContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsAddedContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsAddedContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsAddedContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsAddedContact.cpp')
+  
+  clsContact.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsContact.cpp')
+  
+  clsDeletContact.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeletContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeletContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeletContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeletContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeletContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsDeletContact.cpp')
+  
+  clsMainMenue.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainMenue.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainMenue.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainMenue.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainMenue.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainMenue.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsMainMenue.cpp')
+  
+  clsSearchContact.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsSearchContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsSearchContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsSearchContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsSearchContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsSearchContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsSearchContact.cpp')
+  
+  clsShowListContact.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsShowListContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsShowListContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsShowListContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsShowListContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsShowListContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsShowListContact.cpp')
+  
+  clsUpdateContact.cpp
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(58,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(195,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(326,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateContact.cpp')
+  
+C:\Users\Compu\source\repos\Contact_Management_System\clsString.h(374,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'clsUpdateContact.cpp')
+  
+  Generating Code...
+  Contact_Management_System.vcxproj -> C:\Users\Compu\source\repos\Contact_Management_System\x64\Debug\Contact_Management_System.exe

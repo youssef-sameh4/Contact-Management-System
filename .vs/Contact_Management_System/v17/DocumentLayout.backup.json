@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsAddedContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsAddedContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\Contact_Management_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:Contact_Management_System.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsDeletContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsDeletContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsMainMenue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsMainMenue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsShowListContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsShowListContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsSearchContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsSearchContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsUpdateContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsUpdateContact.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B4982EB1-C4B8-4813-8E4A-CD7A81504CBC}|Contact_Management_System.vcxproj|solutionrelative:clsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsMainMenue.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsMainMenue.h",
+              "RelativeDocumentMoniker": "clsMainMenue.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsMainMenue.h",
+              "RelativeToolTip": "clsMainMenue.h",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-08T23:43:10.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsUpdateContact.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsUpdateContact.h",
+              "RelativeDocumentMoniker": "clsUpdateContact.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsUpdateContact.h",
+              "RelativeToolTip": "clsUpdateContact.h",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-08T23:35:45.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsDeletContact.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsDeletContact.h",
+              "RelativeDocumentMoniker": "clsDeletContact.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsDeletContact.h",
+              "RelativeToolTip": "clsDeletContact.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-08T23:25:19.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsSearchContact.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsSearchContact.h",
+              "RelativeDocumentMoniker": "clsSearchContact.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsSearchContact.h",
+              "RelativeToolTip": "clsSearchContact.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-07T03:21:35.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "clsShowListContact.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsShowListContact.h",
+              "RelativeDocumentMoniker": "clsShowListContact.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsShowListContact.h",
+              "RelativeToolTip": "clsShowListContact.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-07T03:03:12.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsAddedContact.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsAddedContact.h",
+              "RelativeDocumentMoniker": "clsAddedContact.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsAddedContact.h",
+              "RelativeToolTip": "clsAddedContact.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-07T01:08:04.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsContact.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsContact.h",
+              "RelativeDocumentMoniker": "clsContact.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsContact.h",
+              "RelativeToolTip": "clsContact.h",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAJwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-07T00:36:06.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contact_Management_System.cpp",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\Contact_Management_System.cpp",
+              "RelativeDocumentMoniker": "Contact_Management_System.cpp",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\Contact_Management_System.cpp",
+              "RelativeToolTip": "Contact_Management_System.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-07T00:34:54.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsString.h",
+              "DocumentMoniker": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsString.h",
+              "RelativeDocumentMoniker": "clsString.h",
+              "ToolTip": "C:\\Users\\Compu\\source\\repos\\Contact_Management_System\\clsString.h",
+              "RelativeToolTip": "clsString.h",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAAAPQBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-07T01:37:09.866Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
